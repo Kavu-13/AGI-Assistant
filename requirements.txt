@@ -1,0 +1,12 @@
+mss
+pillow
+sounddevice
+soundfile
+pynput
+faster-whisper
+pytesseract
+requests
+pyautogui
+ollama
+opencv-python
+numpy

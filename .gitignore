@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PyInstaller build files
+dist/
+build/
+*.spec
+
+# Temporary user data
+temp_data/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Manually copied Tesseract folder
+Tesseract-OCR/
